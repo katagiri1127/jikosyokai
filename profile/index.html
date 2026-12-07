@@ -40,13 +40,20 @@
 
         <p>名前を入れて、ボタンを押してください。</p>
         <input type="text" id="guest-name">
-        <button onclick="greet()">あいさつする</button>
+        <button id="greet-button">あいさつする</button>
 
         <p>質問を入れて、ボタンを押してください。</p>
-        <input type="text" id="question">
-        <button onclick="answer()">質問する</button>
+        <form id="ask-form">
+            <input type="text" id="question" name="question">
+            <button id="ask-button">質問する</button>
+        </form>
+
+        <p id="char-count">0文字</p>
+        <p id="sent-count">送った回数：0回</p>
+        <button id="clear-button">会話を消す</button>
 
         <p id="reply"></p>
+        <div id="log"></div>
     </main>
 
     <footer>
